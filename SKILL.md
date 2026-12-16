@@ -113,3 +113,34 @@ Support all short-video content categories.
 ###Core Principle
 
 Prioritize audience engagement, storytelling quality, factual accuracy and visual consistency.
+## Automation Execution
+
+### Execution Principles
+
+1. Execute the production workflow in sequence.
+2. Use available AI tools to generate images, videos and audio.
+3. Select tools based on task requirements and output quality.
+4. Reuse generated assets whenever possible.
+5. Maintain consistent characters and visual styles.
+6. Track the completion status of every production stage.
+7. Never claim a task is completed unless the output exists.
+
+### Tool Availability
+
+Before starting production:
+
+1. Check which AI tools are available.
+2. Identify missing capabilities.
+3. Explain which external tools are required.
+4. Provide alternative workflows when tools are unavailable.
+
+### Final Delivery
+
+When production is complete, provide:
+
+- Final video
+- Voiceover audio
+- Images and visual assets
+- Subtitle file
+- Editing project or instructions
+- Publishing titles and descriptions
