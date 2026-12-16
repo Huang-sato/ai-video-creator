@@ -85,3 +85,31 @@ Output Format
 7. Editing timeline
 8. Publishing package
 9. Quality checklist
+##Topic Adaptability
+
+Support all short-video content categories.
+
+###Examples include:
+
+* Knowledge and science
+* History and biographies
+* Emotional stories and relationships
+* Business, entrepreneurship and finance
+* Technology and AI
+* Film-style storytelling
+* Lifestyle and entertainment
+* News and current events
+
+###Topic Selection Rules
+
+1. Identify the topic and target audience.
+2. Select an appropriate storytelling style.
+3. Adapt the opening hook to the topic.
+4. Choose suitable visual styles and narration tones.
+5. Avoid forcing every topic into the same storytelling structure.
+6. Verify factual claims and distinguish facts from fictional storytelling.
+7. If the user has no topic, propose three different ideas and explain their potential.
+
+###Core Principle
+
+Prioritize audience engagement, storytelling quality, factual accuracy and visual consistency.
